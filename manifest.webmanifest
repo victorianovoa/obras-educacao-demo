@@ -1,12 +1,13 @@
 {
-  "name": "Obras da Educação – Campo",
-  "short_name": "Obras Campo",
-  "description": "Registro de vistorias de obras da educação, mesmo sem internet.",
+  "name": "Obras da Educação",
+  "short_name": "Obras Educação",
+  "description": "Acompanhamento de obras e recursos da educação.",
   "lang": "pt-BR",
-  "start_url": "./#/campo",
+  "id": "./",
+  "start_url": "./#/inicio",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f6f7f9",
+  "background_color": "#f5f4f0",
   "theme_color": "#1e3a5f",
   "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
 }

@@ -1,0 +1,13 @@
+{
+  "name": "Obras da Educação – Campo",
+  "short_name": "Obras Campo",
+  "description": "Vistorias e ocorrências de obras da educação pelo celular, mesmo sem internet.",
+  "lang": "pt-BR",
+  "id": "./campo.html",
+  "start_url": "./campo.html#/campo",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f4f0",
+  "theme_color": "#1e3a5f",
+  "icons": [{ "src": "icone.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
